@@ -1,0 +1,12 @@
+# credentials — never commit
+*.env
+.env*
+service-account*.json
+credentials*.json
+*token*
+
+# n8n local data
+.n8n/
+
+# node
+node_modules/
