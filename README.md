@@ -25,6 +25,10 @@ flowchart TD
 
 **The five categories:** `task` · `idea` · `expense` · `read_later` · `reminder_event` — each mapped to its own tab in a "Second Brain Inbox" spreadsheet.
 
+## The workflow in n8n
+
+![n8n workflow canvas](docs/workflow-canvas.png)
+
 ## Key design decisions
 
 - **Webhook, not polling.** Telegram pushes each message to n8n the moment it arrives — no wasted API calls, no delay. Since Telegram requires a public HTTPS endpoint, the local n8n instance is exposed with **ngrok**.
